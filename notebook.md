@@ -1,7 +1,7 @@
 ## Table of Contents
 - [Vocab](#vocab)
- - [Unit 1](#Unit-1)
- - [Unit 2](#Unit-2)
+ -- [Unit 1](#Unit-1)
+ -- [Unit 2](#Unit-2)
 - [Important blocks](#important-blocks)
 - [On the AP Exam](#on-the-ap-exam)
 - [Notebook Style Guide](#markdown-style-guide-for-coding-notebooks)
