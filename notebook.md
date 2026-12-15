@@ -10,10 +10,14 @@
 
   - [Text Formatting](#text-formatting)
 
-- [BJC Labs](BJC-Labs)
+- [BJC Labs Unit 1](BJC-Labs-Unit-1)
   - [Lab 1, Click Alonzo](#Lab-1,-Click-Alonzo)
   - [Lab 2, Gossip](#Lab-2,-Gossip)
   - [Lab 3, Modern Art with Polygons](#Lab-3,-Modern-Art-With-Polygons)
+
+- [BJC Labs Unit 2](BJC-Labs-Unit-2)
+  - [Lab 1 Games](Lab-1-Games)
+  - [Lab 2R Making Lists](Lab-2R-Making-Lists)
 
 - [AP CSP Vocabulary](#AP-CSP-Vocabulary)
 
