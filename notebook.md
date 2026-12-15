@@ -26,29 +26,6 @@
 - [AP CSP Vocabulary](#AP-CSP-Vocabulary)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
  
 ## Vocab
 <details>
