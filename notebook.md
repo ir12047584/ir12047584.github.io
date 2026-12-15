@@ -2,8 +2,11 @@
 - [Vocab](#vocab)
 - [Unit 1](#Unit-1)
 - [Unit 2](#Unit-2)
+
 - [Important blocks](#important-blocks)
+
 - [On the AP Exam](#on-the-ap-exam)
+
 - [Notebook Style Guide](#markdown-style-guide-for-coding-notebooks)
 
   - [Headings](#headings)
@@ -18,8 +21,10 @@
 - [BJC Labs Unit 2](BJC-Labs-Unit-2)
   - [Lab 1 Games](Lab-1-Games)
   - [Lab 2R Making Lists](Lab-2R-Making-Lists)
+  - [Lab 3 Making Decisions](Lab-3-Making-Decisions)
 
 - [AP CSP Vocabulary](#AP-CSP-Vocabulary)
+
 
 
 
